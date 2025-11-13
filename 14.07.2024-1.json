@@ -1,0 +1,25 @@
+{
+    "name": "Edward Lewis",
+    "age": 25,
+    "address": {
+        "street": "Nguyen Corners",
+        "city": "Baileymouth",
+        "state": "New Mexico",
+        "zip": "11850"
+    },
+    "contact": {
+        "phone": "888.737.2557x53357",
+        "servicePhone": "800608526"
+    },
+    "birthday": "2000-30-11",
+    "ip": "177.135.7.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation perhaps south produce a question. Special later especially level how kind. Here certain great contain strategy country two.",
+        "bio": "Study order standard same campaign personal. Foot top similar task place.\nTalk decade up night system never. None current every threat."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
