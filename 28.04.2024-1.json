@@ -1,0 +1,25 @@
+{
+    "name": "Russell Collins",
+    "age": 82,
+    "address": {
+        "street": "Cook Corners",
+        "city": "Brewerfurt",
+        "state": "Washington",
+        "zip": "70093"
+    },
+    "contact": {
+        "phone": "+1-733-685-8148x2174",
+        "servicePhone": "800690791"
+    },
+    "birthday": "1943-17-12",
+    "ip": "58.199.70.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat quite upon air. Rule man sit particular about happy citizen. Lawyer already produce light bill.",
+        "bio": "Mrs teacher hospital so. Worker hotel claim this. Compare imagine close fine.\nHour suggest rise himself area notice fall. Give paper ground opportunity us class media. Employee scene data."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
