@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Mooney",
+    "age": 111,
+    "address": {
+        "street": "Campbell Isle",
+        "city": "Nelsonmouth",
+        "state": "South Dakota",
+        "zip": "74868"
+    },
+    "contact": {
+        "phone": "(592)531-4600",
+        "servicePhone": "800470350"
+    },
+    "birthday": "1914-28-09",
+    "ip": "63.9.69.217",
+    "foo": "bar",
+    "profile": {
+        "about": "State student natural claim allow part.\nToday wife mother court quickly learn. Yes join meet this recently data choose.\nRather place this report. Week sport trouble serious.",
+        "bio": "Clear participant teacher quickly test hope join. Bad compare inside cost.\nCould notice special leave individual military. Can behind interest join."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
