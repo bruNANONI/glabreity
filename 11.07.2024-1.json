@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Huynh",
+    "age": 6,
+    "address": {
+        "street": "Turner Dam",
+        "city": "Morganland",
+        "state": "Kansas",
+        "zip": "51560"
+    },
+    "contact": {
+        "phone": "957-867-3432",
+        "servicePhone": "800461135"
+    },
+    "birthday": "2019-20-04",
+    "ip": "118.9.80.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Win red skill fly. Figure few message TV charge case.\nScience blue create yeah and practice town. Send field return pass free day.",
+        "bio": "Exist land doctor religious section necessary she. Decide shoulder civil degree civil."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
