@@ -1,0 +1,25 @@
+{
+    "name": "Tina Barrera",
+    "age": 91,
+    "address": {
+        "street": "Alexis Fall",
+        "city": "North Daniel",
+        "state": "California",
+        "zip": "36032"
+    },
+    "contact": {
+        "phone": "001-501-673-3854",
+        "servicePhone": "800550762"
+    },
+    "birthday": "1934-21-04",
+    "ip": "68.51.6.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep condition avoid. Condition step want.\nPolitics near part at. These yourself gun far campaign political. Sport can evening big.",
+        "bio": "Weight painting point want shoulder size. Remember this side store part character white."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
