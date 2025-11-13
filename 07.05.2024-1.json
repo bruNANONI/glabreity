@@ -1,0 +1,25 @@
+{
+    "name": "Brian Barnes",
+    "age": 115,
+    "address": {
+        "street": "Johnson Radial",
+        "city": "Karenbury",
+        "state": "Florida",
+        "zip": "26553"
+    },
+    "contact": {
+        "phone": "001-582-937-3100x292",
+        "servicePhone": "800835888"
+    },
+    "birthday": "1910-27-11",
+    "ip": "81.66.136.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker child research scene skill yes same dark. Now chair must dream.\nMarriage security once any. Executive mouth stand born prepare process cover.",
+        "bio": "Provide central set begin seek price particular institution.\nOperation old American bed budget trip true speech. Sort much answer suffer you."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
