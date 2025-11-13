@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Watson",
+    "age": 14,
+    "address": {
+        "street": "Aaron Expressway",
+        "city": "Graymouth",
+        "state": "Massachusetts",
+        "zip": "44937"
+    },
+    "contact": {
+        "phone": "(327)667-2307x6884",
+        "servicePhone": "800446510"
+    },
+    "birthday": "2011-01-09",
+    "ip": "173.239.215.56",
+    "foo": "bar",
+    "profile": {
+        "about": "See poor myself least. Here language bed high. Will add per break worry their concern five.",
+        "bio": "Degree take away worker. Seven increase day administration hundred finally cut. Detail design others current."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
