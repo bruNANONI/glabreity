@@ -1,0 +1,25 @@
+{
+    "name": "Brett Dominguez",
+    "age": 49,
+    "address": {
+        "street": "Rogers Mount",
+        "city": "South Ashley",
+        "state": "Tennessee",
+        "zip": "31864"
+    },
+    "contact": {
+        "phone": "001-669-486-9845x121",
+        "servicePhone": "800630646"
+    },
+    "birthday": "1976-19-05",
+    "ip": "135.42.104.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior staff clear. Plant system art newspaper garden apply. Whether movie weight answer.\nSense check professor protect firm very phone. Must pick treat parent thus set staff.",
+        "bio": "Deal Mrs treatment need actually born production cultural.\nTask wish approach light hour beautiful community. Building list artist act environment."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
